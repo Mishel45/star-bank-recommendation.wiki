@@ -12,11 +12,11 @@ markdown
 
 ```mermaid
 graph TD
-    %% Стилизация элементов
-    classDef actor fill:#e1f5fe,stroke:#0288d1,stroke-width:2px;
-    classDef usecase fill:#fff3e0,stroke:#f57c00,stroke-width:1px;
+    %% Стилизация элементов для профессионального вида
+    classDef actor fill:#e1f5fe,stroke:#0288d1,stroke-width:2px,font-weight:bold;
+    classDef usecase fill:#fff3e0,stroke:#f57c00,stroke-width:1.5px;
 
-    %% Акторы
+    %% Определение Акторов
     User["👥 Пользователь (Клиент)"]:::actor
     Manager["💼 Менеджер (Маркетолог)"]:::actor
     System["⚙️ Внешняя система (DevOps)"]:::actor
@@ -35,7 +35,7 @@ graph TD
     UC7(["UC-7: Принудительно очистить кэш приложения"]):::usecase
     UC8(["UC-8: Получить информацию о сборке и версии сервиса"]):::usecase
 
-    %% Связи
+    %% Связи вариантов использования
     User --> UC1
     User --> UC2
 
@@ -46,6 +46,7 @@ graph TD
 
     System --> UC7
     System --> UC8
+```
 
 ## 📝 Спецификация требований
 
